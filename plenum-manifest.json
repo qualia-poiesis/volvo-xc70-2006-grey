@@ -1,0 +1,258 @@
+{
+  "schema_version": "yaml-ld-q42/v2",
+  "asset_schema": "hmc-asset-schema/v2",
+  "@id": "https://qualia.poiesis.org/entities/volvo-xc70-2006-grey",
+  "slug": "volvo-xc70-2006-grey",
+  "title": "2006 Volvo XC70 Cross Country charcoal grey",
+  "source_repo": "poiesis",
+  "asset_class": "vehicle",
+  "spatial_topology": {
+    "coordinate_frame": {
+      "up": "+Y",
+      "forward": "+Z",
+      "units": "m",
+      "pivot_convention": "base_centered_ground_contact"
+    },
+    "aabb_min_m": [
+      -1.05,
+      0.0,
+      -2.651
+    ],
+    "aabb_max_m": [
+      1.05,
+      1.58,
+      2.401
+    ],
+    "bounding_sphere_m": 3.4,
+    "streaming": {
+      "priority_weight": 0.8,
+      "hlod_mergeable": false
+    },
+    "render_profiles": {
+      "holo": {
+        "entry": "dist/volvo-xc70-2006-grey-pbr.10d",
+        "section": "HOLO:0x0306",
+        "harmonic_order_max": 12
+      },
+      "lod0": {
+        "entry": "dist/lods/lod0.10d",
+        "screen_px_min": 160
+      },
+      "lod1": {
+        "entry": "dist/lods/lod1.10d",
+        "screen_px_min": 64
+      },
+      "lod2": {
+        "entry": "dist/lods/lod2.10d",
+        "screen_px_min": 24
+      },
+      "impostor": {
+        "entry": "dist/lods/volvo-xc70-2006-grey.impo",
+        "oct_grid": [
+          8,
+          8
+        ],
+        "screen_px_min": 4
+      }
+    },
+    "collision_hulls": {
+      "simple": [
+        {
+          "shape": "box",
+          "radius_m": 0.9,
+          "half_height_m": 0.8
+        }
+      ],
+      "complex": {
+        "entry": "dist/lods/lod1.10d",
+        "purpose": [
+          "foot_trace",
+          "decal_projection"
+        ]
+      }
+    },
+    "visibility_proxies": {
+      "occlusion_blocker": null,
+      "not_applicable_reason": "Non-occluder asset_class=vehicle",
+      "shadow_proxy": "dist/lods/lod2.10d",
+      "sdf_gi_volume": {
+        "entry": "dist/volvo-xc70-2006-grey-pbr.10d",
+        "section": "HOLO:0x0306"
+      }
+    }
+  },
+  "physics_matter": {
+    "dynamics": {
+      "body_type": "kinematic_articulated",
+      "mass_kg": 1740.0,
+      "friction_static": 0.85,
+      "friction_dynamic": 0.7,
+      "restitution": 0.04
+    },
+    "surface_materials": [
+      {
+        "tag": "poiesis:Mat_automotive_clearcoat_metallic",
+        "traction": 0.7
+      }
+    ],
+    "fracture_destructibility": {
+      "destructible": false,
+      "not_applicable_reason": "Non-violent commons preservation invariant"
+    },
+    "thermodynamics_weathering": {
+      "thermal_emission_c": 22.0,
+      "ignition_temp_c": null,
+      "wetness_porosity": 0.05,
+      "accumulation_up_mask": true
+    }
+  },
+  "kinematics_animation": {
+    "rig": {
+      "section": "SKL2",
+      "joint_count": 18,
+      "root_joint_index": 0
+    },
+    "ik_targets": [
+      {
+        "id": "ik_ackermann_fl",
+        "mode": "steer_knuckle"
+      }
+    ],
+    "secondary_motion": {
+      "spring_chains": [
+        "suspension"
+      ],
+      "wind_hierarchy_vcol": null
+    },
+    "state_graph": {
+      "default_clip": "IdleParked",
+      "clips": {
+        "IdleParked": {
+          "duration_s": 1.2,
+          "looping": true,
+          "stride_m": 0.0
+        },
+        "DriveCruiseWheelSpin": {
+          "duration_s": 0.8,
+          "looping": true,
+          "stride_m": 2.2
+        },
+        "SteerAckermannSweep": {
+          "duration_s": 2.0,
+          "looping": true,
+          "stride_m": 0.0
+        },
+        "SuspensionJounceRebound": {
+          "duration_s": 1.0,
+          "looping": true,
+          "stride_m": 0.0
+        },
+        "TailgateCampOpenClose": {
+          "duration_s": 1.4,
+          "looping": false,
+          "stride_m": 0.0
+        },
+        "DoorsOpenClose": {
+          "duration_s": 1.3,
+          "looping": false,
+          "stride_m": 0.0
+        }
+      }
+    },
+    "morphs": [
+      "TyreContactPatchSquash",
+      "SuspensionLoadSag"
+    ]
+  },
+  "interactions_affordances": {
+    "trigger_volumes": [
+      {
+        "id": "trigger_park_at_showground_bay",
+        "shape": "sphere",
+        "radius_m": 12.0,
+        "kind": "proximity_alert"
+      }
+    ],
+    "smart_object_slots": [
+      {
+        "id": "socket_driver_tim_v4",
+        "affordance_iri": "poiesis:DriverSeat",
+        "max_concurrent": 1
+      },
+      {
+        "id": "socket_passenger_buddy",
+        "affordance_iri": "poiesis:hasStockingSocket",
+        "max_concurrent": 1
+      },
+      {
+        "id": "socket_wagon_dog_bay",
+        "affordance_iri": "poiesis:CargoBay",
+        "max_concurrent": 1
+      },
+      {
+        "id": "socket_roof_rack",
+        "affordance_iri": "poiesis:RoofRack",
+        "max_concurrent": 1
+      },
+      {
+        "id": "socket_tow_hitch",
+        "affordance_iri": "poiesis:TowHitch",
+        "max_concurrent": 1
+      }
+    ],
+    "state_machine": {
+      "script_abi": "vibe:0.1/actuation-scalar",
+      "controller": "source/actuation.vibe",
+      "controller_vbc": "dist/actuation.vbc",
+      "trust_principal": "PermissiveCommons"
+    },
+    "navigation_markup": {
+      "navmesh_carve": "dynamic_obstacle",
+      "traversal_cost_multiplier": 1.0
+    },
+    "eont_section": "EONT:SectionType=17"
+  },
+  "sensory_spectral_acoustic": {
+    "surface_optical": {
+      "albedo": "dist/surface-albedo.png",
+      "normal": "dist/surface-normal.png",
+      "orm": "dist/surface-orm.png"
+    },
+    "acoustic_profile": {
+      "cues": [
+        {
+          "id": "cue.engine_tailgate",
+          "entry": "dist/volvo-xc70-2006-grey-cue.qac",
+          "loudness_db_1m": 68.0
+        }
+      ]
+    },
+    "non_visual_stimuli": {
+      "emf_entry": "dist/volvo-xc70-2006-grey-field.emf",
+      "m64_entry": "dist/volvo-xc70-2006-grey-material.m64"
+    }
+  },
+  "persistence_provenance": {
+    "serialization": {
+      "delta_fields": [
+        "world_pos64",
+        "yaw_rad",
+        "state_id"
+      ],
+      "dirty_bit_mask_bits": 16
+    },
+    "provenance_rights": {
+      "creator": "Timothy Charles Holborn",
+      "license_spdx": "CC-BY-NC-ND-4.0",
+      "human_rights_note": "UDHR Article 27(2) and ICESCR Article 15(1)(c); Permissive Commons"
+    },
+    "historical_epoch_clock": {
+      "valid_from_year": 2006,
+      "valid_to_year": 2026
+    },
+    "inventory_yield": {
+      "stowable": false,
+      "inspection_lore_q42": "dist/artefact.q42"
+    }
+  }
+}

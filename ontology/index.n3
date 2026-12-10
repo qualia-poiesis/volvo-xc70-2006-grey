@@ -1,0 +1,12 @@
+@prefix qualia: <https://qualiadb.org/ontology/> .
+@prefix poiesis: <https://qualia.poiesis.org/ontology#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+
+<https://qualia.poiesis.org/entities/volvo-xc70-2006-grey> a poiesis:EngineeredArtefactTwin ;
+    dct:title "2006 Volvo XC70 Cross Country charcoal grey" ;
+    dct:creator "Timothy Charles Holborn" ;
+    dct:license <https://creativecommons.org/licenses/by-nc-nd/4.0/> ;
+    qualia:stratumL0 "tyre_contact_ground_plane_and_painted_steel_continuum_m64" ;
+    qualia:stratumL1 "skl2_eighteen_joint_ackermann_door_and_tailgate_tree" ;
+    qualia:stratumL2 "tyre_contact_and_suspension_sag_mrp1" ;
+    qualia:stratumL6QuantumPhysics "principled_bsdf_photonic_pbr_and_vehicle_emf_coupling" .

@@ -1,0 +1,15 @@
+{
+  "schema": "ecopunk.model-completion-claims/v1",
+  "subject_id": "urn:qualia:asset:volvo-xc70-2006-grey",
+  "work_packet": "TW-03",
+  "enforcement_mode": "advisory",
+  "human_review_status": "unreviewed_publish_as_is",
+  "promoted_by_did": null,
+  "non_violent": true,
+  "open_obligations": [
+    "Human visual review of previews remains open.",
+    "Block-loft coachwork is not a factory surface scan.",
+    "MAT1 binder seals coat_weight at 0; metallic roughness stands in for clearcoat.",
+    "Hemi-octahedral impostor bake refuses multi-material albedo, so the cluster DAG is built without that bake."
+  ]
+}

@@ -1,0 +1,74 @@
+import "vibe:0.1/math" as math;
+requires [capability("capability.invoke")];
+
+// volvo-xc70-2006-grey actuation. Clips: IdleParked, DriveCruiseWheelSpin, SteerAckermannSweep, SuspensionJounceRebound, TailgateCampOpenClose, DoorsOpenClose.
+
+pure fn clamp(x: f64, lo: f64, hi: f64) -> f64 {
+    if x < lo { return lo; }
+    if x > hi { return hi; }
+    return x;
+}
+
+pure fn on_spawn(terrain_y: f64, epoch_year: f64) {
+    return {
+        entity_iri: "https://qualia.poiesis.org/entities/volvo-xc70-2006-grey",
+        domain: "made_world",
+        grounded_datum_y_m: terrain_y,
+        mechanism_state: "IdleParked",
+        epoch_year: clamp(epoch_year, 2006.0, 2026.0),
+        non_violent: true
+    };
+}
+
+pure fn on_tick(speed_ms: f64, time_s: f64, steer_rad: f64) {
+    let two_pi = 6.283185307179586;
+    let spin = speed_ms * time_s / 0.358;
+    let sag = clamp(speed_ms / 28.0, 0.0, 1.0) * 0.02;
+    return {
+        clip_IdleParked: if speed_ms < 0.2 { 1.0 } else { 0.0 },
+        clip_DriveCruiseWheelSpin: clamp(speed_ms / 16.0, 0.0, 1.0),
+        clip_SteerAckermannSweep: clamp(steer_rad / 0.45, -1.0, 1.0),
+        clip_SuspensionJounceRebound: math.sin(two_pi * 1.6 * time_s) * sag,
+        morph_TyreContactPatchSquash: clamp(0.15 + sag, 0.0, 1.0),
+        morph_SuspensionLoadSag: sag,
+        wheel_spin_rad: spin
+    };
+}
+
+pure fn on_trigger(trigger_id: f64, distance_m: f64) {
+    let near_bay = if distance_m < 12.0 { 1.0 } else { 0.0 };
+    return {
+        trigger_id: trigger_id,
+        trigger_driver_enter_exit: if trigger_id == 1.0 { 1.0 } else { 0.0 },
+        trigger_buddy_board_wagon_bay: if trigger_id == 2.0 { 1.0 } else { 0.0 },
+        trigger_open_tailgate_camp_setup: if trigger_id == 3.0 { 1.0 } else { 0.0 },
+        trigger_headlights_day_night: if trigger_id == 4.0 { 1.0 } else { 0.0 },
+        trigger_hitch_trailer: if trigger_id == 5.0 { 1.0 } else { 0.0 },
+        trigger_park_at_showground_bay: if trigger_id == 6.0 { near_bay } else { 0.0 },
+        non_violent: true
+    };
+}
+
+pure fn on_macro(macro_id: f64, daylight_01: f64) {
+    return {
+        macro_id: macro_id,
+        headlamp_emissive: if daylight_01 < 0.35 { 1.0 } else { 0.15 },
+        daylight_01: clamp(daylight_01, 0.0, 1.0)
+    };
+}
+
+pure fn summarize_observation(load_01: f64, occupants: f64) {
+    return {
+        entity_iri: "https://qualia.poiesis.org/entities/volvo-xc70-2006-grey",
+        asset_class: "vehicle",
+        load_01: clamp(load_01, 0.0, 1.0),
+        occupant_count: occupants,
+        summary: "volvo-xc70-2006-grey nominal; 18-joint SKL2, EONT triggers, GTOP sockets addressable"
+    };
+}
+
+let sample_spawn = on_spawn(0.0, 2006.0);
+let sample_tick = on_tick(0.0, 0.4, 0.0);
+let sample_trigger = on_trigger(1.0, 4.0);
+let sample_macro = on_macro(4.0, 0.2);
+let sample_summary = summarize_observation(0.3, 1.0);

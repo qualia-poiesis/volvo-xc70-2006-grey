@@ -1,0 +1,28 @@
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix poiesis: <https://qualia.poiesis.org/ontology#> .
+@prefix made: <urn:qualia:made:> .
+@prefix design: <urn:qualia:design:volvo-xc70-2006-grey:> .
+@prefix charter: <https://qualia.poiesis.org/charter/> .
+
+design:rev1 a made:Artefact , made:PassengerVehicle ;
+    dct:title "2006 Volvo XC70 Cross Country charcoal grey" ;
+    made:lengthM "4.733"^^xsd:decimal ;
+    made:widthM "1.86"^^xsd:decimal ;
+    made:heightM "1.58"^^xsd:decimal ;
+    made:curbMassKg "1740.0"^^xsd:decimal ;
+    made:hasComponent <https://qualia.poiesis.org/entities/volvo-xc70-2006-grey#chassis_body> , <https://qualia.poiesis.org/entities/volvo-xc70-2006-grey#wheel_fl> , <https://qualia.poiesis.org/entities/volvo-xc70-2006-grey#tailgate> ;
+    made:hasPort <https://qualia.poiesis.org/entities/volvo-xc70-2006-grey#socket_driver_tim_v4> , <https://qualia.poiesis.org/entities/volvo-xc70-2006-grey#socket_tow_hitch> .
+
+<https://qualia.poiesis.org/entities/volvo-xc70-2006-grey> poiesis:hasStockingSocket <https://qualia.poiesis.org/entities/volvo-xc70-2006-grey#socket_wagon_dog_bay> ;
+    poiesis:hasPlantingSocket <https://qualia.poiesis.org/entities/volvo-xc70-2006-grey#socket_planting_aref> ;
+    charter:hasProfile <https://qualia.poiesis.org/entities/volvo-xc70-2006-grey#profile-natural-person> , <https://qualia.poiesis.org/entities/volvo-xc70-2006-grey#profile-community-steward> , <https://qualia.poiesis.org/entities/volvo-xc70-2006-grey#profile-public-institution> , <https://qualia.poiesis.org/entities/volvo-xc70-2006-grey#profile-permissive-commons> .
+
+<https://qualia.poiesis.org/entities/volvo-xc70-2006-grey#socket_driver_tim_v4> a poiesis:DriverSocket .
+<https://qualia.poiesis.org/entities/volvo-xc70-2006-grey#socket_passenger_buddy> a poiesis:CompanionSocket .
+<https://qualia.poiesis.org/entities/volvo-xc70-2006-grey#socket_wagon_dog_bay> a poiesis:CargoSocket .
+<https://qualia.poiesis.org/entities/volvo-xc70-2006-grey#socket_roof_rack> a poiesis:RackSocket .
+<https://qualia.poiesis.org/entities/volvo-xc70-2006-grey#socket_tow_hitch> a poiesis:HitchSocket .
+<https://qualia.poiesis.org/entities/volvo-xc70-2006-grey#socket_planting_aref> a poiesis:PlantingSocket .
+<https://qualia.poiesis.org/entities/volvo-xc70-2006-grey#profile-permissive-commons> a charter:CustodianshipProfile ;
+    dct:license <https://creativecommons.org/licenses/by-nc-nd/4.0/> .
