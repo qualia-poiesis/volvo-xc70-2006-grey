@@ -36,3 +36,13 @@ L3: "Molecular & Chemical Kinetics"
 L4: "Cellular, Tissue & Biological Morphogenesis"
 L5: "Ecological, Geomorphic & Planetary Systems"
 L6: "L6QuantumPhysics (Quantum Dynamics, Quantum Physics & Quantum Chemistry)"
+odrl_policy:
+  policy_id: "PC-PAYDOWN-1.0"
+  attribution_required: true
+  free_for_natural_persons: true
+  perpetual_fees_prohibited: true
+  author_attribution: "Copyright (c) 2026 Timothy Charles Holborn (CC BY-NC-ND 4.0)"
+maturity_tier: "M0"
+provenance:
+  was_derived_from: "urn:sha256:0f5a3f42f2327288b15773a6c473b52e0ad4d20d97740dd62afc5b228e4d27f1"
+  pre_upgrade_sha256: "0f5a3f42f2327288b15773a6c473b52e0ad4d20d97740dd62afc5b228e4d27f1"
