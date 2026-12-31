@@ -1,10 +1,10 @@
 {
   "schema": "synth.project/v2",
-  "name": "volvo-xc70-2006-grey",
+  "name": "crosscountry-estate-wagon-2006-grey",
   "domain": "made_world",
   "fiction": true,
-  "entity_iri": "https://qualia.poiesis.org/entities/volvo-xc70-2006-grey",
-  "entry_source": "source/volvo-xc70-2006-grey.vibe",
+  "entity_iri": "https://ns.civics.au/entities/crosscountry-estate-wagon-2006-grey",
+  "entry_source": "source/crosscountry-estate-wagon-2006-grey.vibe",
   "actuation_source": "source/actuation.vibe",
   "manifest": "manifest.q42.yaml",
   "license": "CC-BY-NC-ND-4.0",

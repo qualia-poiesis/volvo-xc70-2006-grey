@@ -61,7 +61,7 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 377408,
-    "path": "\\\\?\\C:\\github\\poiesis\\volvo-xc70-2006-grey\\dist\\volvo-xc70-2006-grey.10d",
+    "path": "\\/?/<workspace>/poiesis/crosscountry-estate-wagon-2006-grey/dist/crosscountry-estate-wagon-2006-grey.10d",
     "sha256": "2b9382f1e7f9e9823d9b90a843b5c44544cba3c8f07e0081c88f00e01cbb8839"
   },
   "textures": {

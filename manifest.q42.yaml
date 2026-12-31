@@ -1,39 +1,76 @@
-schema: "yaml-ld-q42/v2"
-"@id": "https://qualia.poiesis.org/entities/volvo-xc70-2006-grey"
-"@type": "poiesis:EngineeredArtefactTwin"
-name: "volvo-xc70-2006-grey"
-slug: "volvo-xc70-2006-grey"
-title: "2006 Volvo XC70 Cross Country charcoal grey"
-domain: "made_world"
-fiction: true
+'@context':
+  '@vocab': https://ns.civics.au/qualiadb/core#
+  qualia: https://ns.civics.au/qualiadb/ontology#
+  poiesis: https://ns.civics.au/poiesis/ontology#
+  dcterms: http://purl.org/dc/terms/
+schema: yaml-ld-q42/v2
+'@id': https://ns.civics.au/entities/crosscountry-estate-wagon-2006-grey
+'@type': poiesis:EngineeredArtefactTwin
+name: crosscountry-estate-wagon-2006-grey
+slug: crosscountry-estate-wagon-2006-grey
+title: 2006 Slate Grey Crosscountry Estate Wagon
+domain: made_world
+asset_class: vehicle
+fiction: false
 export_ai_tools: true
-dcterms:title: "2006 Volvo XC70 Cross Country charcoal grey"
-dcterms:creator: "Timothy Charles Holborn"
-dcterms:license: "CC-BY-NC-ND-4.0"
+dcterms:title: 2006 Slate Grey Crosscountry Estate Wagon
+dcterms:creator: Timothy Charles Holborn
+dcterms:license: CC-BY-NC-ND-4.0
 human_rights_governance:
-  agreement_basis: "Permissive Commons and UDHR Article 27(2) / ICESCR Article 15(1)(c)"
+  agreement_basis: Permissive Commons and UDHR Article 27(2) / ICESCR Article 15(1)(c)
   moral_rights_protected: true
+multi_scale_layers:
+- L0Continuum
+- L1RigidArticulatedPgaXpbd
+- L2SoftBodyFluid
+- L3MolecularChemical
+- L4CellularBiological
+- L5EcologicalGeomorphic
+- L6QuantumPhysics
 computational_strata:
-  L0: "tyre_contact_ground_plane_and_painted_steel_continuum_m64"
-  L1: "skl2_eighteen_joint_ackermann_door_and_tailgate_tree"
-  L2: "tyre_contact_and_suspension_sag_mrp1"
-  L3: "metallic_paint_glass_and_elastomer_bsdf"
-  L4: "cabin_service_and_12v_bus_hygiene"
-  L5: "gtop_driver_companion_cargo_rack_and_hitch_sockets"
-  L6_QuantumPhysics: "principled_bsdf_photonic_pbr_and_vehicle_emf_coupling"
+  L0: tyre_contact_ground_plane_m64
+  L1: skl2_ackermann_awd_wheel_and_hatch_tree
+  L2: all_road_damper_and_tyre_flex
+  L3: metallic_paint_cladding_skidplate_elastomer
+  L4: cabin_air_filtration_and_12v_bus
+  L5: tow_hitch_roof_rail_and_cargo_sockets
+  L6_QuantumPhysics: principled_bsdf_clearcoat_and_vehicle_emf
 artifacts:
-  hmc: "dist/volvo-xc70-2006-grey.hmc"
-  primary_10d: "dist/volvo-xc70-2006-grey-pbr.10d"
-  gtop_q42: "dist/volvo-xc70-2006-grey-gtop.q42"
-  lore_q42: "dist/artefact.q42"
-  index_q42: "dist/index.q42"
+  hmc: dist/crosscountry-estate-wagon-2006-grey.hmc
+  primary_10d: dist/crosscountry-estate-wagon-2006-grey-pbr.10d
+  lods:
+  - dist/lods/lod0.10d
+  - dist/lods/lod1.10d
+  - dist/lods/lod2.10d
+  derivatives:
+  - dist/derivatives/crosscountry-estate-wagon-2006-grey-film-h5.10d
+  - dist/derivatives/crosscountry-estate-wagon-2006-grey-game-h4-slim.10d
+  - dist/derivatives/crosscountry-estate-wagon-2006-grey-cartoon.10d
+  gtop_cborld: dist/crosscountry-estate-wagon-2006-grey.gtop.cborld
+  index_q42: dist/index.q42
+  artefact_q42: dist/artefact.q42
+  custodianship_q42: dist/custodianship.q42
+  actuation_vibe: source/actuation.vibe
+  actuation_vbc: dist/actuation.vbc
 odrl_policy:
-  policy_id: "PC-PAYDOWN-1.0"
+  policy_id: PC-PAYDOWN-1.0
   attribution_required: true
   free_for_natural_persons: true
   perpetual_fees_prohibited: true
-  author_attribution: "Copyright (c) 2026 Timothy Charles Holborn (CC BY-NC-ND 4.0)"
-maturity_tier: "M0"
+  author_attribution: Copyright (c) 2026 Timothy Charles Holborn (CC BY-NC-ND 4.0)
+maturity_tier: M1
 provenance:
-  was_derived_from: "urn:sha256:b35e0da26c2e1e2f74b11efc3f138d958da83708b6d089f6ca49ad65b02c2dfe"
-  pre_upgrade_sha256: "b35e0da26c2e1e2f74b11efc3f138d958da83708b6d089f6ca49ad65b02c2dfe"
+  was_derived_from: urn:sha256:b35e0da26c2e1e2f74b11efc3f138d958da83708b6d089f6ca49ad65b02c2dfe
+  pre_upgrade_sha256: b35e0da26c2e1e2f74b11efc3f138d958da83708b6d089f6ca49ad65b02c2dfe
+human_review_status: PENDING_HUMAN_REVIEW
+art_approval: PENDING_HUMAN_REVIEW
+spatial_boundaries:
+  aabb_min_m:
+  - -1.04
+  - 0.0
+  - -2.475
+  aabb_max_m:
+  - 1.04
+  - 1.6309
+  - 2.475
+  coordinate_frame: right_handed_y_up_meters

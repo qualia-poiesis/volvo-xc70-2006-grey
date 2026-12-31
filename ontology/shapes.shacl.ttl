@@ -1,7 +1,7 @@
 @prefix sh: <http://www.w3.org/ns/shacl#> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 @prefix made: <urn:qualia:made:> .
-@prefix design: <urn:qualia:design:volvo-xc70-2006-grey:> .
+@prefix design: <urn:qualia:design:crosscountry-estate-wagon-2006-grey:> .
 
 design:ArtefactShape a sh:NodeShape ;
     sh:targetNode design:rev1 ;

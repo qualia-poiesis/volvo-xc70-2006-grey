@@ -1,0 +1,21 @@
+{
+  "schema": "qualia.open-master-archive/v1",
+  "slug": "crosscountry-estate-wagon-2006-grey",
+  "org": "poiesis",
+  "art_approval": "PENDING_HUMAN_REVIEW",
+  "master_10d": "dist/derivatives/crosscountry-estate-wagon-2006-grey-film-h5.10d",
+  "game_slim_10d": "dist/derivatives/crosscountry-estate-wagon-2006-grey-game-h4-slim.10d",
+  "cartoon_10d": "dist/derivatives/crosscountry-estate-wagon-2006-grey-cartoon.10d",
+  "resolution": 2048,
+  "ktx2_keys": [
+    "textures/ktx2/ef9c24d3665ce507f39d1910d2319d6847b52398fcaa1cfb6c5420108441739a/rgba8.ktx2",
+    "textures/ktx2/e2688bba300c65075f7e4123e732c64f1bd8471e6d5d3bbf4029ca8f571b3337/rgba8.ktx2",
+    "textures/ktx2/26b4bd8bf9aa9dbe86fd8fb4b1f9b1306c1f3e2dcc253c6830d0ba6320049fac/rgba8.ktx2"
+  ],
+  "qar_backup_dir": "urn:qar-backup:sota11/crosscountry-estate-wagon-2006-grey",
+  "png_textures": [
+    "dist/textures/ef9c24d3665ce507f39d1910d2319d6847b52398fcaa1cfb6c5420108441739a.png",
+    "dist/textures/e2688bba300c65075f7e4123e732c64f1bd8471e6d5d3bbf4029ca8f571b3337.png",
+    "dist/textures/26b4bd8bf9aa9dbe86fd8fb4b1f9b1306c1f3e2dcc253c6830d0ba6320049fac.png"
+  ]
+}

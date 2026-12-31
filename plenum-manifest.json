@@ -1,9 +1,9 @@
 {
   "schema_version": "yaml-ld-q42/v2",
   "asset_schema": "hmc-asset-schema/v2",
-  "@id": "https://qualia.poiesis.org/entities/volvo-xc70-2006-grey",
-  "slug": "volvo-xc70-2006-grey",
-  "title": "2006 Volvo XC70 Cross Country charcoal grey",
+  "@id": "https://ns.civics.au/entities/crosscountry-estate-wagon-2006-grey",
+  "slug": "crosscountry-estate-wagon-2006-grey",
+  "title": "2006 Crosscountry Estate Cross Country charcoal grey",
   "source_repo": "poiesis",
   "asset_class": "vehicle",
   "spatial_topology": {
@@ -30,7 +30,7 @@
     },
     "render_profiles": {
       "holo": {
-        "entry": "dist/volvo-xc70-2006-grey-pbr.10d",
+        "entry": "dist/crosscountry-estate-wagon-2006-grey-pbr.10d",
         "section": "HOLO:0x0306",
         "harmonic_order_max": 12
       },
@@ -47,7 +47,7 @@
         "screen_px_min": 24
       },
       "impostor": {
-        "entry": "dist/lods/volvo-xc70-2006-grey.impo",
+        "entry": "dist/lods/crosscountry-estate-wagon-2006-grey.impo",
         "oct_grid": [
           8,
           8
@@ -76,7 +76,7 @@
       "not_applicable_reason": "Non-occluder asset_class=vehicle",
       "shadow_proxy": "dist/lods/lod2.10d",
       "sdf_gi_volume": {
-        "entry": "dist/volvo-xc70-2006-grey-pbr.10d",
+        "entry": "dist/crosscountry-estate-wagon-2006-grey-pbr.10d",
         "section": "HOLO:0x0306"
       }
     }
@@ -107,11 +107,7 @@
     }
   },
   "kinematics_animation": {
-    "rig": {
-      "section": "SKL2",
-      "joint_count": 18,
-      "root_joint_index": 0
-    },
+    "rig": null,
     "ik_targets": [
       {
         "id": "ik_ackermann_fl",
@@ -162,7 +158,8 @@
     "morphs": [
       "TyreContactPatchSquash",
       "SuspensionLoadSag"
-    ]
+    ],
+    "not_applicable_reason": "Static rigid asset; SKL1/SKL2 stripped in W5-Poi-3."
   },
   "interactions_affordances": {
     "trigger_volumes": [
@@ -222,14 +219,14 @@
       "cues": [
         {
           "id": "cue.engine_tailgate",
-          "entry": "dist/volvo-xc70-2006-grey-cue.qac",
+          "entry": "dist/crosscountry-estate-wagon-2006-grey-cue.qac",
           "loudness_db_1m": 68.0
         }
       ]
     },
     "non_visual_stimuli": {
-      "emf_entry": "dist/volvo-xc70-2006-grey-field.emf",
-      "m64_entry": "dist/volvo-xc70-2006-grey-material.m64"
+      "emf_entry": "dist/crosscountry-estate-wagon-2006-grey-field.emf",
+      "m64_entry": "dist/crosscountry-estate-wagon-2006-grey-material.m64"
     }
   },
   "persistence_provenance": {
