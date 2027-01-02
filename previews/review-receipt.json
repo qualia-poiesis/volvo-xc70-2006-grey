@@ -61,13 +61,13 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 1379136,
-    "path": "\\\\?\\C:\\github\\poiesis\\crosscountry-estate-wagon-2006-grey\\dist\\crosscountry-estate-wagon-2006-grey-pbr.10d",
+    "path": "crosscountry-estate-wagon-2006-grey/dist/crosscountry-estate-wagon-2006-grey-pbr.10d",
     "sha256": "bf6b3b94f1caf2af712650bf97c808dfaf5e49ca3fd113395340b9b578c926f1"
   },
   "textures": {
     "asset_key": "outputs/crosscountry-estate-wagon-2006-grey-pbr.10d",
     "auto_discovered": false,
-    "hmc_path": "C:\\github\\poiesis\\crosscountry-estate-wagon-2006-grey\\dist\\crosscountry-estate-wagon-2006-grey.hmc",
+    "hmc_path": "crosscountry-estate-wagon-2006-grey/dist/crosscountry-estate-wagon-2006-grey.hmc",
     "hmc_sha256": "76006502ef8ef69337231de4f7fa774466da3220f4a8dcad3e3a35a9e2cd0403",
     "requested": 2,
     "resident": 2
