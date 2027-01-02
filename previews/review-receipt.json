@@ -42,7 +42,7 @@
         0.40824830532073975
       ]
     },
-    "materials": "canonical-MAT1",
+    "materials": "canonical-MAT5",
     "normals": "absent-renderer-derived",
     "requested_camera_distance": 3.2446248531341553,
     "screen_space_ao_available": true,
@@ -61,20 +61,20 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 1379136,
-    "path": "\\\\?\\C:\\Users\\Hp\\AppData\\Local\\Temp\\n10d_crosscountry-estate-wagon-2006-grey__3soniu8\\crosscountry-estate-wagon-2006-grey-pbr.10d",
+    "path": "\\\\?\\C:\\github\\poiesis\\crosscountry-estate-wagon-2006-grey\\dist\\crosscountry-estate-wagon-2006-grey-pbr.10d",
     "sha256": "bf6b3b94f1caf2af712650bf97c808dfaf5e49ca3fd113395340b9b578c926f1"
   },
   "textures": {
     "asset_key": "outputs/crosscountry-estate-wagon-2006-grey-pbr.10d",
     "auto_discovered": false,
-    "hmc_path": "C:\\Users\\Hp\\AppData\\Local\\Temp\\n10d_crosscountry-estate-wagon-2006-grey__3soniu8\\stage\\crosscountry-estate-wagon-2006-grey.hmc",
-    "hmc_sha256": "64d86b9ece5f1b0081a8c2afe7eea06e206c436b99d4333c83df0885ec414cea",
+    "hmc_path": "C:\\github\\poiesis\\crosscountry-estate-wagon-2006-grey\\dist\\crosscountry-estate-wagon-2006-grey.hmc",
+    "hmc_sha256": "76006502ef8ef69337231de4f7fa774466da3220f4a8dcad3e3a35a9e2cd0403",
     "requested": 2,
     "resident": 2
   },
   "views": [
     {
-      "bytes": 4936240,
+      "bytes": 720028,
       "camera_distance_applied": 3.2446248531341553,
       "camera_distance_requested": 3.2446248531341553,
       "camera_pitch": 0.2800000011920929,
@@ -85,12 +85,12 @@
       ],
       "camera_yaw": 0.7200000286102295,
       "file": "three-quarter-view-assumed.png",
-      "height": 2048,
-      "sha256": "6f65eabb29b1bf22c1e652e63a8e00dc62da48324bbd8ba68bd8db9e49f0c1ff",
-      "width": 2048
+      "height": 768,
+      "sha256": "c47117e99a6e22baa99f8bb386b35280b15605bbecffa35f2a76d486f51c4f2e",
+      "width": 768
     },
     {
-      "bytes": 4881317,
+      "bytes": 708496,
       "camera_distance_applied": 3.2446248531341553,
       "camera_distance_requested": 3.2446248531341553,
       "camera_pitch": 0.11999999731779099,
@@ -101,12 +101,12 @@
       ],
       "camera_yaw": 1.5707963705062866,
       "file": "side-view-assumed.png",
-      "height": 2048,
-      "sha256": "cd4c3ddebf7fdeb157d154487db2e7e6001949efb34127361f505a30359f42b7",
-      "width": 2048
+      "height": 768,
+      "sha256": "69c89ccf5dc906b6cfa48350f2ecd70ed129add089e84ba32390bb0148a3d6ab",
+      "width": 768
     },
     {
-      "bytes": 4843602,
+      "bytes": 698382,
       "camera_distance_applied": 3.2446248531341553,
       "camera_distance_requested": 3.2446248531341553,
       "camera_pitch": 0.11999999731779099,
@@ -117,9 +117,9 @@
       ],
       "camera_yaw": 0.0,
       "file": "front-view-assumed.png",
-      "height": 2048,
-      "sha256": "ae6f49b5f465e4fafd3965fea9e18b8af5581bac774608954130f72100cb1d76",
-      "width": 2048
+      "height": 768,
+      "sha256": "714d4065782b5d57482a8c866781ff22796de77debaa82f999fb9fa25120d4a3",
+      "width": 768
     }
   ]
 }
